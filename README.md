@@ -1,3 +1,9 @@
+---
+title: "Pubky Apps, Tools and Resources"
+description: "Pubky apps, libraries, and tools. Pubky is an open protocol that pairs keypairs with user-controlled home servers."
+permalink: /
+---
+
 A curated list of awesome Pubky resources, libraries, tools and applications. Pubky is an open protocol for per-public-key backends for censorship resistant web applications. 
 
 ## What is Pubky?
