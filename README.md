@@ -67,6 +67,7 @@ This list tracks libraries, SDKs, apps, and tooling built around the protocol â€
 - [pubky-chat](https://github.com/pubky/pubky-chat)![stars](https://img.shields.io/github/stars/pubky/pubky-chat.svg?style=social) - Pubky Encrypted-Link chat kinds spec and library suite
 - [pubky-rooms](https://github.com/secondl1ght/pubky-rooms)![stars](https://img.shields.io/github/stars/secondl1ght/pubky-rooms.svg?style=social) - Sovereign live chat rooms on the Pubky protocol, built with Phoenix LiveView
 - [paykit-wdk-wallet](https://github.com/pubky/paykit-wdk-wallet)![stars](https://img.shields.io/github/stars/pubky/paykit-wdk-wallet.svg?style=social) - React Native example wallet combining Tether WDK and Pubky Paykit (testnet reference): public and private payments, payment requests with proofs, allowances and backups
+- [pubky-mobile-app-ios](https://github.com/pubky/pubky-mobile-app-ios)![stars](https://img.shields.io/github/stars/pubky/pubky-mobile-app-ios.svg?style=social) - Native SwiftUI iPhone app for Pubky that signs in with Pubky Ring or Bitkit
 
 
 ### Libraries and infrastructure 
@@ -97,6 +98,9 @@ This list tracks libraries, SDKs, apps, and tooling built around the protocol â€
 - [pubky-oidc](https://github.com/PastaGringo/pubky-oidc)![stars](https://img.shields.io/github/stars/PastaGringo/pubky-oidc.svg?style=social) - OpenID Connect provider whose only sign-in method is Pubky Ring.
 - [pubky-market-specs](https://github.com/pubky/pubky-market-specs)![stars](https://img.shields.io/github/stars/pubky/pubky-market-specs.svg?style=social) - Rust crate and npm package that validates Pubky Market shop, listing, drop, and receipt records.
 - [pubky-switch](https://github.com/pubky/pubky-switch)![stars](https://img.shields.io/github/stars/pubky/pubky-switch.svg?style=social) - Messaging and coordination service for Pubky identities: hosts a sealed, ordered inbox per identity with signed claims, admission control and identity management
+- [pinakes](https://github.com/pubky/pinakes)![stars](https://img.shields.io/github/stars/pubky/pinakes.svg?style=social) - Pubky index of external resources people reference, served as typed searchable cards
+- [pubky-indexer](https://github.com/pubky/pubky-indexer)![stars](https://img.shields.io/github/stars/pubky/pubky-indexer.svg?style=social) - Homeserver indexer for Pubky in the browser, Node or React Native
+- [pubky-dispatch-push-relay](https://github.com/pubky/pubky-dispatch-push-relay)![stars](https://img.shields.io/github/stars/pubky/pubky-dispatch-push-relay.svg?style=social) - Push notification relay for Pubky Dispatch over APNs and FCM
 
 ### Research & Proposals
 - [atomicity](https://github.com/pubky/atomicity)![stars](https://img.shields.io/github/stars/pubky/atomicity.svg?style=social) - A peer-to-peer mutual credit system proposal combining Paykit, Pkarr, and Offset-like mutual credit for open credit issuance in any denomination
