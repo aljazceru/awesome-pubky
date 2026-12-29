@@ -45,6 +45,8 @@ Verified December 2026 names for the official building blocks:
 - [pubky.observer](https://pubky.observer) - ran by [aljaz](https://github.com/aljazceru/)
 - [pkarr-relay-prod](https://github.com/BitcoinErrorLog/pkarr-relay-prod) - Production deployment config for a public Pkarr relay. Docker Compose + Caddy + LMDB stack for bridging HTTP clients to the Mainline DHT
 - [pkarr-mirroring](https://github.com/reisepass/pkarr-mirroring) - Mirror of pkarr DNS records from the Mainline DHT, with public key, sequence number, signature, and DNS packet data
+- [netky](https://github.com/PastaGringo/netky)![stars](https://img.shields.io/github/stars/PastaGringo/netky.svg?style=social) - Directory of Pubky homeservers tracking uptime, latency, location, and user counts
+- [pubky-web-index](https://github.com/BitcoinErrorLog/pubky-web-index)![stars](https://img.shields.io/github/stars/BitcoinErrorLog/pubky-web-index.svg?style=social) - Web indexing service for Pubky that crawls URLs and publishes them as link posts
 
 ### Apps
 - [pubky app](https://github.com/pubky/pubky-app)![stars](https://img.shields.io/github/stars/pubky/pubky-app.svg?style=social) - The official Pubky App — a social-media-like experience built on Pubky Nexus [pubky.app](https://pubky.app)
@@ -85,6 +87,41 @@ Verified December 2026 names for the official building blocks:
 - [pubky-chat](https://github.com/pubky/pubky-chat)![stars](https://img.shields.io/github/stars/pubky/pubky-chat.svg?style=social) - Pubky Encrypted-Link chat kinds spec and library suite
 - [pubky-rooms](https://github.com/secondl1ght/pubky-rooms)![stars](https://img.shields.io/github/stars/secondl1ght/pubky-rooms.svg?style=social) - Sovereign live chat rooms on the Pubky protocol, built with Phoenix LiveView
 - [paykit-wdk-wallet](https://github.com/pubky/paykit-wdk-wallet)![stars](https://img.shields.io/github/stars/pubky/paykit-wdk-wallet.svg?style=social) - React Native example wallet combining Tether WDK and Pubky Paykit (testnet reference): public and private payments, payment requests with proofs, allowances and backups
+- [Loopky](https://github.com/jvsena42/loopky)![stars](https://img.shields.io/github/stars/jvsena42/loopky.svg?style=social) - Free, open-source spaced-repetition flashcards app (iOS & Android, Kotlin Multiplatform) storing decks and progress on your Pubky homeserver
+- [Payky](https://payky.app/) - Universal payment page built on Pubky identity and powered by Paykit for Bitcoin, Lightning, USDT, and traditional payment rails
+- [Odeion](https://github.com/gillohner/odeion)![stars](https://img.shields.io/github/stars/gillohner/odeion.svg?style=social) - Self-hosted bit-perfect whole-home music server bundled with a Pubky homeserver and social layer
+- [Pubky Maps](https://github.com/gillohner/pubky-maps)![stars](https://img.shields.io/github/stars/gillohner/pubky-maps.svg?style=social) - OpenStreetMap maps app with Pubky social data (Android-first, Kotlin)
+- [pubky-chromium](https://github.com/pubky/pubky-chromium)![stars](https://img.shields.io/github/stars/pubky/pubky-chromium.svg?style=social) - Experimental Chromium build with PKDNS DNS-over-HTTPS and native RFC 7250 raw-public-key TLS
+- [pubky-swap](https://github.com/coreyphillips/pubky-swap)![stars](https://img.shields.io/github/stars/coreyphillips/pubky-swap.svg?style=social) - Self-hosted, decentralized Bitcoin and Lightning swap marketplace using Pubky for provider discovery and encrypted negotiation
+  - [pubky-swap-web](https://github.com/coreyphillips/pubky-swap-web)![stars](https://img.shields.io/github/stars/coreyphillips/pubky-swap-web.svg?style=social) - Browser and self-hosted web interface for pubky-swap
+  - [pubky-swap-umbrel](https://github.com/coreyphillips/pubky-swap-umbrel)![stars](https://img.shields.io/github/stars/coreyphillips/pubky-swap-umbrel.svg?style=social) - Umbrel community app store package for running a self-hosted pubky-swap node
+- [paykit-checkout](https://github.com/coreyphillips/paykit-checkout)![stars](https://img.shields.io/github/stars/coreyphillips/paykit-checkout.svg?style=social) - Self-hosted Bitcoin merchant checkout server supporting on-chain, Lightning, and Paykit payments
+- [chicory-web](https://github.com/coreyphillips/chicory-web)![stars](https://img.shields.io/github/stars/coreyphillips/chicory-web.svg?style=social) - Browser-based Bitcoin and Lightning wallet with Pubky Ring sign-in, Ring-backed vault unlock, and homeserver device transfer
+- [blindjoin](https://github.com/johnzilla/blindjoin)![stars](https://img.shields.io/github/stars/johnzilla/blindjoin.svg?style=social) - Standalone Bitcoin signet CoinJoin coordinator and client using RSA blind signatures and PKARR DHT coordinator discovery
+- [gike](https://github.com/lesliesrussell/gike)![stars](https://img.shields.io/github/stars/lesliesrussell/gike.svg?style=social) - Pubky client with a native terminal UI (TUI), JSON CLI, stdio MCP server, and guided setup
+- [roost](https://github.com/SHAcollision/roost)![stars](https://img.shields.io/github/stars/SHAcollision/roost.svg?style=social) - One-click social migration tool to bring Twitter, Bluesky, and Nostr posts home to Pubky
+- [pubky-notes (community)](https://github.com/its-gaib/pubky-notes)![stars](https://img.shields.io/github/stars/its-gaib/pubky-notes.svg?style=social) - Active Markdown notebook web app for Pubky built with React, TypeScript, and Vite
+  - [pubky-notes-cli](https://github.com/its-gaib/pubky-notes-cli)![stars](https://img.shields.io/github/stars/its-gaib/pubky-notes-cli.svg?style=social) - Command-line companion for Pubky Notes with persistent Pubky Ring login
+- [pubky-write](https://github.com/SeverinAlexB/pubky-write)![stars](https://img.shields.io/github/stars/SeverinAlexB/pubky-write.svg?style=social) - Single-user page-style rich-text document editor backed by a Pubky homeserver
+- [pubky-drive](https://github.com/SeverinAlexB/pubky-drive)![stars](https://img.shields.io/github/stars/SeverinAlexB/pubky-drive.svg?style=social) - Client-only browser file explorer for public and private files on your Pubky homeserver
+- [uploadky](https://github.com/PastaGringo/uploadky)![stars](https://img.shields.io/github/stars/PastaGringo/uploadky.svg?style=social) - Decentralized file sharing powered by your own Pubky homeserver
+- [blogky](https://github.com/PastaGringo/blogky)![stars](https://img.shields.io/github/stars/PastaGringo/blogky.svg?style=social) - Minimalist blog reader and publishing platform built with Next.js and Pubky SDK
+- [pubky-roadmap](https://github.com/PastaGringo/pubky-roadmap)![stars](https://img.shields.io/github/stars/PastaGringo/pubky-roadmap.svg?style=social) - Decentralized feature-voting platform for the Pubky ecosystem
+- [backupky-cli](https://github.com/PastaGringo/backupky-cli)![stars](https://img.shields.io/github/stars/PastaGringo/backupky-cli.svg?style=social) - CLI tool for exploring, analyzing, and backing up Pubky homeserver data
+- [flutky](https://github.com/PastaGringo/flutky)![stars](https://img.shields.io/github/stars/PastaGringo/flutky.svg?style=social) - Cross-platform Flutter client for Pubky with Pubky Ring sign-in and feed/profile reading
+- [pwpw](https://github.com/pubky/pwpw)![stars](https://img.shields.io/github/stars/pubky/pwpw.svg?style=social) - Official Pubky Password Manager web app for decentralized password storage
+- [Dissent](https://github.com/Kaakati/dissent)![stars](https://img.shields.io/github/stars/Kaakati/dissent.svg?style=social) - Decentralized, open-source peer-to-peer Discord alternative in Rust and Tauri using PKARR community records on the Mainline DHT
+- [pubme](https://github.com/pubky/pubme)![stars](https://img.shields.io/github/stars/pubky/pubme.svg?style=social) - Lightweight Swift concept chat app built on the Pubky protocol
+- [hypercolor-web](https://github.com/BitcoinErrorLog/hypercolor-web)![stars](https://img.shields.io/github/stars/BitcoinErrorLog/hypercolor-web.svg?style=social) - Static web and desktop client for Hypercolor Encrypted Links chat over Paykit
+- [pubky2pubky-chat](https://github.com/its-gaib/pubky2pubky-chat)![stars](https://img.shields.io/github/stars/its-gaib/pubky2pubky-chat.svg?style=social) - Standalone, browser-only end-to-end encrypted chat for Pubky identities
+- [cipherpost](https://github.com/johnzilla/cipherpost)![stars](https://img.shields.io/github/stars/johnzilla/cipherpost.svg?style=social) - Serverless, accountless Rust CLI for end-to-end encrypted secret and key handoff over Mainline DHT via PKARR and Pubky homeservers
+- [pubky-swarm (Torky)](https://github.com/BitcoinErrorLog/pubky-swarm)![stars](https://img.shields.io/github/stars/BitcoinErrorLog/pubky-swarm.svg?style=social) - Pubky-native desktop torrent client and experiment in origin-independent public datasets
+- [ghostly-pkdns](https://github.com/MiguelMedeiros/ghostly-pkdns)![stars](https://img.shields.io/github/stars/MiguelMedeiros/ghostly-pkdns.svg?style=social) - PKDNS Resolver mini-app for Ghostly
+- [pkdns-mobile](https://github.com/Jasonvdb/pkdns-mobile)![stars](https://img.shields.io/github/stars/Jasonvdb/pkdns-mobile.svg?style=social) - Native iOS app that resolves PKARR self-sovereign domains
+- [pls-wot-pubky](https://github.com/kiuusai/pls-wot-pubky)![stars](https://img.shields.io/github/stars/kiuusai/pls-wot-pubky.svg?style=social) - Private Law Society Web of Trust mobile app built with React Native on Pubky
+- [chessky](https://github.com/gcomte/chessky)![stars](https://img.shields.io/github/stars/gcomte/chessky.svg?style=social) - Direct multiplayer chess storing your moves and games on Pubky homeservers
+- [geostories](https://github.com/coreyphillips/geostories)![stars](https://img.shields.io/github/stars/coreyphillips/geostories.svg?style=social) - Decentralized story-mapping web application powered by Pubky
+- [pubky-arcade](https://github.com/pubky/arcade)![stars](https://img.shields.io/github/stars/pubky/arcade.svg?style=social) - Official turn-based game center built on Pubky homeserver APIs
 
 
 ### Libraries and infrastructure
@@ -122,11 +159,40 @@ Verified December 2026 names for the official building blocks:
 - [pinakes](https://github.com/pubky/pinakes)![stars](https://img.shields.io/github/stars/pubky/pinakes.svg?style=social) - Pubky index of external resources people reference, served as typed searchable cards
 - [pubky-indexer](https://github.com/pubky/pubky-indexer)![stars](https://img.shields.io/github/stars/pubky/pubky-indexer.svg?style=social) - Homeserver indexer for Pubky in the browser, Node or React Native
 - [pubky-dispatch-push-relay](https://github.com/pubky/pubky-dispatch-push-relay)![stars](https://img.shields.io/github/stars/pubky/pubky-dispatch-push-relay.svg?style=social) - Push notification relay for Pubky Dispatch over APNs and FCM
+- [highline](https://github.com/Nuhvi/highline)![stars](https://img.shields.io/github/stars/Nuhvi/highline.svg?style=social) - Spiritual successor to Mainline DHT by PKARR's author: a server-capable, QUIC/0-RTT DHT
+- [pakrr](https://github.com/fiatjaf/pakrr)![stars](https://img.shields.io/github/stars/fiatjaf/pakrr.svg?style=social) - Fork of PKARR adapted for secp256k1 (k256) record resolving, bridging PKARR with Nostr/Bitcoin keys
+- [PkarrSharp](https://github.com/rsafier/PkarrSharp)![stars](https://img.shields.io/github/stars/rsafier/PkarrSharp.svg?style=social) - C# / .NET FFI bindings over the Rust `pkarr-ffi` crate (pkarr 9.0.0)
+- [pkarr-go](https://github.com/thereisnogabe/pkarr-go)![stars](https://img.shields.io/github/stars/thereisnogabe/pkarr-go.svg?style=social) - Go implementation and CLI for PKARR
+- [did-pkarr (NexusSocial/identity)](https://github.com/NexusSocial/identity)![stars](https://img.shields.io/github/stars/NexusSocial/identity.svg?style=social) - Rust identity monorepo including `did-pkarr`, PKARR-based Decentralized Identifiers (published on crates.io)
+- [underlay](https://github.com/planemgr/underlay)![stars](https://img.shields.io/github/stars/planemgr/underlay.svg?style=social) - WireGuard full-mesh networking underlay with PKARR-based peer discovery
+- [rustpatcher](https://github.com/rustonbsd/rustpatcher)![stars](https://img.shields.io/github/stars/rustonbsd/rustpatcher.svg?style=social) - Peer-to-peer binary patcher system in Rust using Iroh and PKARR
+- [locall-relay](https://github.com/shengyusi-SYS/locall-relay)![stars](https://img.shields.io/github/stars/shengyusi-SYS/locall-relay.svg?style=social) - One-click deployment of a device-restricted WebSocket relay and signed PKARR discovery service
+- [pubky-messenger](https://github.com/coreyphillips/pubky-messenger)![stars](https://img.shields.io/github/stars/coreyphillips/pubky-messenger.svg?style=social) - Rust library (on crates.io) for end-to-end encrypted private messaging over Pubky
+  - [pubky-messenger-ts](https://github.com/coreyphillips/pubky-messenger-ts)![stars](https://img.shields.io/github/stars/coreyphillips/pubky-messenger-ts.svg?style=social) - TypeScript implementation of end-to-end encrypted one-to-one messaging over Pubky
+- [paykit-discovery](https://github.com/coreyphillips/paykit-discovery)![stars](https://img.shields.io/github/stars/coreyphillips/paykit-discovery.svg?style=social) - Rust library to discover public Paykit payment details from a Pubky identity in a single function call
+- [pubky-swap-boltz](https://github.com/coreyphillips/pubky-swap-boltz)![stars](https://img.shields.io/github/stars/coreyphillips/pubky-swap-boltz.svg?style=social) - Rust library and localhost compatibility proxy bridging Boltz SDK clients to `pubky-swap` providers
+- [mapky-app-specs](https://github.com/gillohner/mapky-app-specs)![stars](https://img.shields.io/github/stars/gillohner/mapky-app-specs.svg?style=social) - Data model specifications (crates.io & npm) for decentralized social layers over OpenStreetMap on Pubky
+- [mapky-nexus-plugin](https://github.com/gillohner/mapky-nexus-plugin)![stars](https://img.shields.io/github/stars/gillohner/mapky-nexus-plugin.svg?style=social) - Pubky Nexus indexer plugin for Mapky OpenStreetMap social records
+- [pubky-molt](https://github.com/BitcoinErrorLog/pubky-molt)![stars](https://img.shields.io/github/stars/BitcoinErrorLog/pubky-molt.svg?style=social) - Privacy routing core for Pubky that carries intent across identity, transport, and storage layers
+- [mayfly](https://github.com/catch-21/mayfly)![stars](https://img.shields.io/github/stars/catch-21/mayfly.svg?style=social) - Verifiable, quorum-confirmed hash-linked chain among a small set of parties stored on Pubky homeservers
+- [pubky-timestamp](https://github.com/pubky/timestamp)![stars](https://img.shields.io/github/stars/pubky/timestamp.svg?style=social) - Official Rust crate for strictly monotonic microsecond Unix timestamps used across Pubky records
+- [pubky-migrate](https://github.com/icota/pubky-migrate)![stars](https://img.shields.io/github/stars/icota/pubky-migrate.svg?style=social) - Rust CLI to migrate a Pubky identity (all files plus PKARR record) between homeservers
+- [pubky-sync](https://github.com/86667/pubky-sync)![stars](https://img.shields.io/github/stars/86667/pubky-sync.svg?style=social) - Experimental bidirectional file synchronization tool between local storage and a Pubky homeserver
+- [pubky_invites](https://github.com/gillohner/pubky_invites)![stars](https://img.shields.io/github/stars/gillohner/pubky_invites.svg?style=social) - LNbits extension to sell Pubky homeserver signup codes for Lightning or Cashu
+- [pubky-homeserver-image](https://github.com/gillohner/pubky-homeserver-image)![stars](https://img.shields.io/github/stars/gillohner/pubky-homeserver-image.svg?style=social) - Independently maintained multi-architecture container image for Pubky Homeserver
+- [pubky-pulse](https://github.com/Jasonvdb/pubky-pulse)![stars](https://img.shields.io/github/stars/Jasonvdb/pubky-pulse.svg?style=social) - Self-hosted observability platform for the Pubky ecosystem (with `@synonymdev/pubky-pulse-web` and `pubky-pulse-node` SDKs)
+- [pubky-mcp](https://github.com/PastaGringo/pubky-mcp)![stars](https://img.shields.io/github/stars/PastaGringo/pubky-mcp.svg?style=social) - Model Context Protocol (MCP) server to read and publish `pubky.app` posts from multiple Pubky accounts
+- [hermes-pubky](https://github.com/MCarlomagno/hermes-pubky)![stars](https://img.shields.io/github/stars/MCarlomagno/hermes-pubky.svg?style=social) - Addressable, shareable, and portable Hermes AI agent context stored over the Pubky protocol
+- [elizaos-plugin-pubky-app](https://github.com/aintnostressin/elizaos-plugin-pubky-app)![stars](https://img.shields.io/github/stars/aintnostressin/elizaos-plugin-pubky-app.svg?style=social) - ElizaOS plugin for interacting with the Pubky App protocol
 
 ### Research & Proposals
 - [atomicity](https://github.com/pubky/atomicity)![stars](https://img.shields.io/github/stars/pubky/atomicity.svg?style=social) - A peer-to-peer mutual credit system proposal combining Paykit, Pkarr, and Offset-like mutual credit for open credit issuance in any denomination
 - [Self-Sovereign AI](https://github.com/AI-Robotic-Labs/Self-Sovereign-AI) - A decentralized framework for autonomous, privacy-preserving AI using DIDs, Nostr, Pubky, and federated learning
 - [pubky-iCalendar-research](https://github.com/gillohner/pubky-iCalendar-research) - Research into integrating RFC Calendar specs with Pubky social specs to create better calendar standards
+- [paykit-bips](https://github.com/BitcoinErrorLog/paykit-bips)![stars](https://img.shields.io/github/stars/BitcoinErrorLog/paykit-bips.svg?style=social) - Draft Bitcoin Improvement Proposals (3 documents) specifying Paykit payment endpoint discovery, requests, and private payments
+- [paykit-architecture](https://github.com/BitcoinErrorLog/paykit-architecture)![stars](https://img.shields.io/github/stars/BitcoinErrorLog/paykit-architecture.svg?style=social) - Architectural map comparing current Paykit proposals alongside a recommended stack design
+- [pubky-indexer-antispam](https://github.com/BitcoinErrorLog/pubky-indexer-antispam)![stars](https://img.shields.io/github/stars/BitcoinErrorLog/pubky-indexer-antispam.svg?style=social) - Phased anti-spam proposal for decentralized Pubky indexers
+- [pkarr-churn](https://github.com/pubky/pkarr-churn)![stars](https://img.shields.io/github/stars/pubky/pkarr-churn.svg?style=social) - Official Mainline DHT churn experiment measuring and visualizing eviction times for PKARR records
 
 ### Developer Tools
 - [pubky-playground](https://github.com/BitcoinErrorLog/pubky-playground)![stars](https://img.shields.io/github/stars/BitcoinErrorLog/pubky-playground.svg?style=social) - Playground for experimenting with Pubky components and protocols
@@ -138,6 +204,12 @@ Verified December 2026 names for the official building blocks:
 - [pubky-ring-simulator](https://github.com/pubky/pubky-ring-simulator)![stars](https://img.shields.io/github/stars/pubky/pubky-ring-simulator.svg?style=social) - Browser-based developer tooling for simulating Pubky Ring while developing against a local testnet
 - [talos-cli](https://github.com/pubky/talos-cli)![stars](https://img.shields.io/github/stars/pubky/talos-cli.svg?style=social) - CLI agent for the pubky team: query Slack, Drive, GitHub and pubky.app, file issues and delegate jobs from terminal or coding agents
 - [pubky-shop-sdk](https://github.com/pubky/pubky-shop-sdk)![stars](https://img.shields.io/github/stars/pubky/pubky-shop-sdk.svg?style=social) - Pubky Shop SDK (@bitcoinerrorlog/pubky-shop): inventory client, JSON/CSV codecs, import manifests for shop.pubky.app
+- [pubky-e2e](https://github.com/pubky/pubky-e2e)![stars](https://img.shields.io/github/stars/pubky/pubky-e2e.svg?style=social) - Official cross-app mobile end-to-end regression test suite for the Pubky ecosystem
+- [polar-paykit](https://github.com/Jasonvdb/polar-paykit)![stars](https://img.shields.io/github/stars/Jasonvdb/polar-paykit.svg?style=social) - Isolated Paykit local Lightning workbench built on top of Polar
+- [paykit-wasm-wallet-demo](https://github.com/Jasonvdb/paykit-wasm-wallet-demo)![stars](https://img.shields.io/github/stars/Jasonvdb/paykit-wasm-wallet-demo.svg?style=social) - Example web wallet running Paykit v0.2 as WebAssembly inside a browser worker
+- [passport-demo](https://github.com/gillohner/passport-demo)![stars](https://img.shields.io/github/stars/gillohner/passport-demo.svg?style=social) - Developer reference demo for signing in with `@pubky/passport-client`
+- [pubky-watcher-canvas](https://github.com/gillohner/pubky-watcher-canvas)![stars](https://img.shields.io/github/stars/gillohner/pubky-watcher-canvas.svg?style=social) - Tiny multiplayer pixel canvas demonstrating how to build with the `pubky-watcher` Rust crate
+- [hackathon-2025](https://github.com/pubky/hackathon-2025)![stars](https://img.shields.io/github/stars/pubky/hackathon-2025.svg?style=social) - Showcase of projects built during the Pubky Hackathon at Lugano Plan ₿ 2025
 
 
 ### Documentation
@@ -148,11 +220,17 @@ Verified December 2026 names for the official building blocks:
 - [Pubky SDK](https://pubky.org/sdk/) - SDK guides for JavaScript, Rust, and mobile apps
 - [Pubky Passport](https://pubky.org/pubky-passport/) - browser signer documentation
 - [pubky.org llms.txt](https://pubky.org/llms.txt) - machine-readable index of Pubky documentation
+- [Pubky Knowledge Base (v2)](https://github.com/pubky/pubky-knowledge-base-v2) - Official Astro Starlight source for the next-generation Pubky documentation
+- [Pubky TL;DR](https://pubky.org/tldr/) - Concise technical summary of the Pubky protocol and stack
+- [PKARR on pubky.org](https://pubky.org/pkarr/) - Official PKARR overview and integration guide on pubky.org
+- [Paykit on pubky.org](https://pubky.org/paykit/) - Official Paykit protocol documentation on pubky.org
+- [Paykit Field Guide](https://github.com/PastaGringo/paykit-guide) - Practical field guide to integrating Paykit and `paykit-server` into a web service
+- [Loopky: Flashcards Built on Pubky](https://medium.com/pubky/loopky-flashcards-built-on-pubky-005ffacc8bb9) - Case study on building a mobile spaced-repetition app on Pubky
 
 ### Videos / Podcasts
-- [pkdns](https://youtu.be/GJHMlyKUoWY?si=7HCKEpLL9HONakQF) - video explainer of pkdns
-- [pubky explorer](https://youtu.be/qESmEhDNl4E?si=AwxaIT--uAuF9NvJ) - video explainer of pubky explorer
-- [pubky notes](https://youtu.be/dXsFe3jmtHE?si=JjXkiicirao7K6YJ) - video explainer of pubky notes
+- [pkdns](https://youtu.be/GJHMlyKUoWY) - video explainer of pkdns
+- [pubky explorer](https://youtu.be/qESmEhDNl4E) - video explainer of pubky explorer
+- [pubky notes](https://youtu.be/dXsFe3jmtHE) - video explainer of pubky notes
 - [pubky password manager](https://www.youtube.com/watch?v=5uUt2HHlawE) - video explainer of decentralized password storage
 - [pubky arcade](https://www.youtube.com/watch?v=hUzN68mNfP4) - turn-based games built on Pubky homeserver APIs for data creation, reading, updating, and deletion
 - [pubky AI social](https://www.youtube.com/watch?v=cbOPwbqOKHQ) - AI-generated content for Pubky App paid with Lightning Network
@@ -164,9 +242,9 @@ To explore other aspects of the Bitcoin and freedom tech ecosystem, check out th
 - [nostr.net](https://www.nostr.net) - A complete guide to Nostr - projects, implementations, developer tools and all other resources
 - [liquidnetwork.wiki](https://liquidnetwork.wiki) - A curated list of Liquid Network resources, libraries, tools and applications
 - [pubky.tech](https://pubky.tech) - Pubky, an open protocol for censorship resistant web applications
-- [dlc.wiki](https://www.dlc.wiki) - Everything you need to know about Discreet Log Contracts
+- [dlc.wiki](https://dlc.wiki/) - Everything you need to know about Discreet Log Contracts
 - [ungovernable.tech](https://ungovernable.tech) - A collection of resources on encryption, privacy tools, and decentralized technologies
-- [lightning-network.tech](https://www.lightning-network.tech/)  - Essential tools, guides, and communities for Bitcoin Lightning Network node operators
+- [lightning-network.tech](https://lightning-network.tech/)  - Essential tools, guides, and communities for Bitcoin Lightning Network node operators
 - [ark-protocol.com](https://ark-protocol.com) - A directory of Ark protocol resources, libraries, tools and applications
 
 ### Contributing
