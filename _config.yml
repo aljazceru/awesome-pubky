@@ -10,7 +10,8 @@ author: aljaz
 lang: en
 baseurl: ""
 url: "https://pubky.tech"
-
+logo: /assets/og.png
+image: /assets/og.png
 
 show_downloads: false
 google_analytics: G-CX14PCNWPJ

@@ -1,0 +1,45 @@
+# pubky.tech
+
+> pubky.tech is a curated directory of Pubky apps, libraries, SDKs, homeservers, and developer tools. Pubky is an open protocol that pairs cryptographic keypairs, used as identities, with user-controlled homeservers so people own their identity and choose where their data lives.
+
+This file summarizes the directory for AI crawlers. The full human-readable list lives at https://pubky.tech/. Canonical Pubky documentation is at https://pubky.org/, with a machine-readable index at https://pubky.org/llms.txt
+
+## Start here
+
+- [pubky.tech](https://pubky.tech/): Curated Pubky ecosystem directory
+- [pubky.org](https://pubky.org/): Official Pubky overview, protocol docs, and developer guides
+- [pubky.org llms.txt](https://pubky.org/llms.txt): Machine-readable index of Pubky documentation
+- [pubky.app](https://pubky.app/): Working Pubky social app you can sign in to today
+- [PKDNS](https://pkdns.net/): Resolve DNS records published under public keys
+
+## Core stack
+
+- [pubky-homeserver](https://github.com/pubky/pubky-homeserver): Homeserver, SDK, protocol formats, and local testnet
+- [pkarr](https://github.com/pubky/pkarr): Public Key Addressable Resource Records on the Mainline DHT
+- [pubky-nexus](https://github.com/pubky/pubky-nexus): Social graph indexer and REST API
+- [pubky-ring](https://github.com/pubky/pubky-ring): Mobile keychain for identities and app authorization
+- [pubky-social-specs](https://github.com/pubky/pubky-social-specs): Shared social data schemas
+- [pubky-dispatch](https://github.com/pubky/pubky-dispatch): Inbox and coordination service for Pubky identities
+- [paykit-rs](https://github.com/pubky/paykit-rs): Paykit payment protocol on Pubky Dispatch
+
+## Official apps and services
+
+- [Pubky Ring](https://pubkyring.app/): Mobile key manager
+- [Pubky Passport](https://passport.pubky.app/): Browser signer for Pubky identities
+- [Pubky Explorer](https://explorer.pubky.app/): Browse files tied to a Pubky identity
+- [Paykit](https://paykit.to/): Payment discovery and exchange on Pubky
+- [pubky-native](https://github.com/pubky/pubky-native): Native iPhone and Android Pubky apps
+- [pubky-backup](https://github.com/pubky/pubky-backup): Local backup of published homeserver data
+
+## Documentation
+
+- [Overview](https://pubky.org/overview/): What Pubky is
+- [Homeservers](https://pubky.org/homeserver/): Homeserver documentation
+- [Getting started](https://pubky.org/getting-started/): Create an identity and try pubky.app
+- [SDK](https://pubky.org/sdk/): JavaScript, Rust, and mobile SDK guides
+- [PKARR design](https://github.com/pubky/pkarr/tree/main/design): PKARR protocol specification
+
+## Optional
+
+- [GitHub repository](https://github.com/aljazceru/awesome-pubky/): Source for this directory
+- [Sitemap](https://pubky.tech/sitemap.xml): Crawlable URL list

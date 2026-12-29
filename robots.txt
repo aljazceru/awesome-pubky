@@ -2,3 +2,6 @@ User-agent: *
 Allow: /
 
 Sitemap: https://pubky.tech/sitemap.xml
+
+# Machine-readable summary for AI crawlers
+# https://pubky.tech/llms.txt
